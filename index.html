@@ -1,1 +1,263 @@
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080604">
+<title>MADAME KIM | Korean Beauty • Global Business</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#080604;color:#f5e5c1;font-family:Georgia,serif;line-height:1.7}
+:root{--gold:#d9b46b;--cream:#f5e5c1}
+header{padding:16px 5%;border-bottom:1px solid #806333;background:#080604}
+.top{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.logo{font-size:22px;letter-spacing:3px;color:var(--gold);text-decoration:none}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:var(--cream);text-decoration:none;font-size:14px}
+select{background:#15100a;color:var(--cream);border:1px solid var(--gold);padding:9px;border-radius:20px}
+.hero{max-width:1000px;margin:25px auto;padding:0 12px}
+.hero img{width:100%;height:auto;display:block;border:1px solid #806333;box-shadow:0 0 35px #80633333}
+section{max-width:1000px;margin:auto;padding:65px 22px;text-align:center;border-top:1px solid #80633355}
+h1,h2{color:var(--gold);font-weight:normal;letter-spacing:2px}
+h1{font-size:36px}
+h2{font-size:30px;margin-bottom:20px}
+p{font-size:17px;color:#e8dcc5}
+.line{width:85px;height:1px;background:var(--gold);margin:22px auto}
+.btn{display:inline-block;margin-top:25px;padding:12px 30px;border:1px solid var(--gold);border-radius:35px;color:var(--cream);text-decoration:none}
+.btn:hover{background:var(--gold);color:#080604}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:30px}
+.feature{border:1px solid #806333;padding:20px 12px;background:#100c08}
+.feature b{display:block;color:var(--gold);font-size:25px}
+.feature h3{font-size:16px;font-weight:normal;margin:8px 0}
+.feature p{font-size:13px}
+.email{color:var(--gold);font-size:19px}
+footer{text-align:center;padding:28px;border-top:1px solid #806333;color:#c7aa76;font-size:13px}
+[dir="rtl"] body{text-align:right}
+@media(max-width:700px){
+.top{justify-content:center}
+nav{justify-content:center;gap:12px}
+.features{grid-template-columns:repeat(2,1fr)}
+h1{font-size:27px}
+}
+@media(max-width:380px){.features{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="top">
+<a class="logo" href="#home">MADAME KIM</a>
+<nav>
+<a href="#about" data-t="nav1">О нас</a>
+<a href="#work" data-t="nav2">Как мы работаем</a>
+<a href="#contact" data-t="nav3">Контакты</a>
+</nav>
+<select id="lang" aria-label="Language">
+<option value="ru">RU Русский</option>
+<option value="en">EN English</option>
+<option value="ko">한국어</option>
+<option value="zh">中文</option>
+<option value="ja">日本語</option>
+<option value="es">ES Español</option>
+<option value="fr">FR Français</option>
+<option value="ar">AR العربية</option>
+</select>
+</div>
+</header>
+
+<main id="home">
+
+<div class="hero">
+<img src="1000007407.webp" alt="MADAME KIM — Korean Beauty Global Business">
+</div>
+
+<section>
+<h1 data-t="welcome">Добро пожаловать в MADAME KIM</h1>
+<div class="line"></div>
+<p data-t="intro">Откройте мир корейской красоты для своего бизнеса. Мы стремимся соединять международных покупателей с корейскими производителями косметики и парфюмерии.</p>
+<a class="btn" href="#about" data-t="button">Откройте наш мир →</a>
+</section>
+
+<section id="about">
+<h2 data-t="about">О нас</h2>
+<div class="line"></div>
+<p data-t="aboutText">MADAME KIM — международный B2B-проект, посвящённый корейской красоте. Наша цель — помогать оптовым покупателям находить корейских производителей и поставщиков косметики и парфюмерии.</p>
+</section>
+
+<section id="work">
+<h2 data-t="work">Как мы работаем</h2>
+<div class="line"></div>
+<p data-t="workText">Мы стремимся выстраивать надёжные деловые связи между корейскими производителями и международными партнёрами. Условия сотрудничества обсуждаются индивидуально.</p>
+<div class="features">
+<div class="feature"><b>◇</b><h3 data-t="f1">Премиальные бренды</h3><p data-t="d1">Мир корейской красоты</p></div>
+<div class="feature"><b>✧</b><h3 data-t="f2">Прямые поставщики</h3><p data-t="d2">Поиск производителей в Корее</p></div>
+<div class="feature"><b>◎</b><h3 data-t="f3">Международные возможности</h3><p data-t="d3">Сотрудничество без границ</p></div>
+<div class="feature"><b>♢</b><h3 data-t="f4">Надёжное сотрудничество</h3><p data-t="d4">Долгосрочные деловые отношения</p></div>
+</div>
+</section>
+
+<section>
+<h2 data-t="products">Наши продукты</h2>
+<div class="line"></div>
+<p data-t="productsText">Ассортимент и предложения для партнёров находятся в стадии формирования. Свяжитесь с нами, чтобы обсудить сотрудничество.</p>
+</section>
+
+<section id="contact">
+<h2 data-t="contact">Контакты</h2>
+<div class="line"></div>
+<p data-t="contactText">По вопросам международного сотрудничества:</p>
+<br>
+<a class="email" href="mailto:galakim290@gmail.com">galakim290@gmail.com</a>
+<p data-t="social" style="margin-top:20px">Наши социальные сети скоро появятся здесь.</p>
+</section>
+</main>
+
+<footer>
+© <span id="year"></span> MADAME KIM · KOREAN BEAUTY • GLOBAL BUSINESS
+</footer>
+
+<script>
+const translations={
+ru:{
+nav1:"О нас",nav2:"Как мы работаем",nav3:"Контакты",
+welcome:"Добро пожаловать в MADAME KIM",
+intro:"Откройте мир корейской красоты для своего бизнеса. Мы стремимся соединять международных покупателей с корейскими производителями косметики и парфюмерии.",
+button:"Откройте наш мир →",about:"О нас",
+aboutText:"MADAME KIM — международный B2B-проект, посвящённый корейской красоте. Наша цель — помогать оптовым покупателям находить корейских производителей и поставщиков косметики и парфюмерии.",
+work:"Как мы работаем",
+workText:"Мы стремимся выстраивать надёжные деловые связи между корейскими производителями и международными партнёрами. Условия сотрудничества обсуждаются индивидуально.",
+f1:"Премиальные бренды",d1:"Мир корейской красоты",
+f2:"Прямые поставщики",d2:"Поиск производителей в Корее",
+f3:"Международные возможности",d3:"Сотрудничество без границ",
+f4:"Надёжное сотрудничество",d4:"Долгосрочные деловые отношения",
+products:"Наши продукты",productsText:"Ассортимент и предложения для партнёров находятся в стадии формирования. Свяжитесь с нами, чтобы обсудить сотрудничество.",
+contact:"Контакты",contactText:"По вопросам международного сотрудничества:",social:"Наши социальные сети скоро появятся здесь."
+},
+en:{
+nav1:"About Us",nav2:"How We Work",nav3:"Contact",
+welcome:"Welcome to MADAME KIM",
+intro:"Discover Korean beauty for your business. We aim to connect international buyers with Korean cosmetics and fragrance manufacturers.",
+button:"Discover Our World →",about:"About Us",
+aboutText:"MADAME KIM is an international B2B project dedicated to Korean beauty. Our goal is to help wholesale buyers find Korean cosmetics and fragrance manufacturers and suppliers.",
+work:"How We Work",
+workText:"We aim to build reliable business connections between Korean manufacturers and international partners. Cooperation terms are discussed individually.",
+f1:"Premium Brands",d1:"The world of Korean beauty",
+f2:"Direct Suppliers",d2:"Finding manufacturers in Korea",
+f3:"Global Opportunities",d3:"Cooperation without borders",
+f4:"Trusted Cooperation",d4:"Long-term business relationships",
+products:"Our Products",productsText:"Our product range and partner offers are currently being developed. Contact us to discuss cooperation.",
+contact:"Contact",contactText:"For international business inquiries:",social:"Our social media links will appear here soon."
+},
+ko:{
+nav1:"회사 소개",nav2:"협력 방식",nav3:"연락처",
+welcome:"MADAME KIM에 오신 것을 환영합니다",
+intro:"비즈니스를 위한 한국 뷰티의 세계를 만나보세요. 해외 바이어와 한국 화장품 및 향수 제조업체를 연결하는 것을 목표로 합니다.",
+button:"브랜드 알아보기 →",about:"회사 소개",
+aboutText:"MADAME KIM은 한국 뷰티를 소개하는 국제 B2B 프로젝트입니다. 도매 구매자가 한국 화장품 및 향수 제조업체와 공급업체를 찾을 수 있도록 돕는 것이 목표입니다.",
+work:"협력 방식",
+workText:"한국 제조업체와 해외 파트너 간의 신뢰할 수 있는 비즈니스 관계를 구축하고자 합니다. 협력 조건은 개별적으로 협의합니다.",
+f1:"프리미엄 브랜드",d1:"한국 뷰티의 세계",
+f2:"직접 공급업체",d2:"한국 제조업체 찾기",
+f3:"글로벌 기회",d3:"국경을 넘어서는 협력",
+f4:"신뢰할 수 있는 협력",d4:"장기적인 비즈니스 관계",
+products:"제품",productsText:"제품 구성과 파트너 제안은 현재 준비 중입니다. 협력에 대해 문의해 주세요.",
+contact:"연락처",contactText:"국제 비즈니스 문의:",social:"소셜 미디어 링크가 곧 추가될 예정입니다."
+},
+zh:{
+nav1:"关于我们",nav2:"合作方式",nav3:"联系方式",
+welcome:"欢迎来到 MADAME KIM",
+intro:"为您的事业开启韩国美妆世界。我们致力于连接国际买家与韩国化妆品及香水制造商。",
+button:"探索我们的世界 →",about:"关于我们",
+aboutText:"MADAME KIM 是一个专注于韩国美妆的国际 B2B 项目。我们的目标是帮助批发买家寻找韩国化妆品及香水制造商和供应商。",
+work:"合作方式",
+workText:"我们致力于建立韩国制造商与国际合作伙伴之间可靠的商业联系。具体合作条件将单独协商。",
+f1:"高端品牌",d1:"韩国美妆世界",
+f2:"直接供应商",d2:"寻找韩国制造商",
+f3:"国际机遇",d3:"跨越国界的合作",
+f4:"可靠合作",d4:"长期商业关系",
+products:"我们的产品",productsText:"产品系列和合作方案目前正在筹备中。欢迎联系我们洽谈合作。",
+contact:"联系方式",contactText:"国际商务咨询：",social:"我们的社交媒体链接即将上线。"
+},
+ja:{
+nav1:"私たちについて",nav2:"取引の流れ",nav3:"お問い合わせ",
+welcome:"MADAME KIMへようこそ",
+intro:"ビジネスのために韓国ビューティーの世界を発見してください。海外のバイヤーと韓国の化粧品・香水メーカーをつなぐことを目指しています。",
+button:"ブランドを見る →",about:"私たちについて",
+aboutText:"MADAME KIMは韓国ビューティーに特化した国際B2Bプロジェクトです。卸売バイヤーが韓国の化粧品・香水メーカーやサプライヤーを見つけられるよう支援することを目指しています。",
+work:"取引の流れ",
+workText:"韓国のメーカーと海外パートナーの間に信頼できるビジネス関係を築くことを目指しています。協力条件は個別に相談します。",
+f1:"プレミアムブランド",d1:"韓国ビューティーの世界",
+f2:"直接サプライヤー",d2:"韓国メーカーを探す",
+f3:"国際的な機会",d3:"国境を越えた協力",
+f4:"信頼できる協力",d4:"長期的なビジネス関係",
+products:"製品",productsText:"製品ラインナップとパートナー向け提案は現在準備中です。協力についてお問い合わせください。",
+contact:"お問い合わせ",contactText:"国際ビジネスに関するお問い合わせ：",social:"SNSリンクは近日公開予定です。"
+},
+es:{
+nav1:"Nosotros",nav2:"Cómo trabajamos",nav3:"Contacto",
+welcome:"Bienvenido a MADAME KIM",
+intro:"Descubra el mundo de la belleza coreana para su negocio. Nuestro objetivo es conectar compradores internacionales con fabricantes coreanos de cosméticos y perfumería.",
+button:"Descubra nuestro mundo →",about:"Nosotros",
+aboutText:"MADAME KIM es un proyecto B2B internacional dedicado a la belleza coreana. Nuestro objetivo es ayudar a los compradores mayoristas a encontrar fabricantes y proveedores coreanos de cosméticos y perfumería.",
+work:"Cómo trabajamos",
+workText:"Buscamos crear relaciones comerciales fiables entre fabricantes coreanos y socios internacionales. Las condiciones de colaboración se acuerdan individualmente.",
+f1:"Marcas premium",d1:"El mundo de la belleza coreana",
+f2:"Proveedores directos",d2:"Búsqueda de fabricantes en Corea",
+f3:"Oportunidades globales",d3:"Colaboración sin fronteras",
+f4:"Colaboración fiable",d4:"Relaciones comerciales duraderas",
+products:"Nuestros productos",productsText:"Nuestra gama de productos y propuestas para socios están en preparación. Contáctenos para hablar de colaboración.",
+contact:"Contacto",contactText:"Consultas comerciales internacionales:",social:"Nuestros enlaces de redes sociales estarán disponibles pronto."
+},
+fr:{
+nav1:"À propos",nav2:"Notre fonctionnement",nav3:"Contact",
+welcome:"Bienvenue chez MADAME KIM",
+intro:"Découvrez l'univers de la beauté coréenne pour votre entreprise. Notre objectif est de mettre en relation les acheteurs internationaux avec les fabricants coréens de cosmétiques et de parfums.",
+button:"Découvrez notre univers →",about:"À propos",
+aboutText:"MADAME KIM est un projet B2B international consacré à la beauté coréenne. Notre objectif est d'aider les acheteurs en gros à trouver des fabricants et fournisseurs coréens de cosmétiques et de parfums.",
+work:"Notre fonctionnement",
+workText:"Nous souhaitons établir des relations commerciales fiables entre les fabricants coréens et les partenaires internationaux. Les conditions de coopération sont discutées individuellement.",
+f1:"Marques premium",d1:"L'univers de la beauté coréenne",
+f2:"Fournisseurs directs",d2:"Recherche de fabricants en Corée",
+f3:"Opportunités internationales",d3:"Une coopération sans frontières",
+f4:"Partenariat fiable",d4:"Relations commerciales durables",
+products:"Nos produits",productsText:"Notre gamme et nos propositions pour les partenaires sont en cours de préparation. Contactez-nous pour discuter d'une coopération.",
+contact:"Contact",contactText:"Demandes de coopération internationale :",social:"Nos liens vers les réseaux sociaux seront bientôt disponibles."
+},
+ar:{
+nav1:"من نحن",nav2:"كيف نعمل",nav3:"اتصل بنا",
+welcome:"مرحباً بكم في MADAME KIM",
+intro:"اكتشفوا عالم الجمال الكوري لأعمالكم. نهدف إلى ربط المشترين الدوليين بمصنّعي مستحضرات التجميل والعطور في كوريا.",
+button:"اكتشفوا عالمنا ←",about:"من نحن",
+aboutText:"MADAME KIM هو مشروع دولي للتعاملات بين الشركات، متخصص في الجمال الكوري. نهدف إلى مساعدة مشتري الجملة في العثور على مصنّعي وموردي مستحضرات التجميل والعطور في كوريا.",
+work:"كيف نعمل",
+workText:"نسعى إلى بناء علاقات تجارية موثوقة بين المصنّعين الكوريين والشركاء الدوليين. تتم مناقشة شروط التعاون بشكل فردي.",
+f1:"علامات تجارية فاخرة",d1:"عالم الجمال الكوري",
+f2:"موردون مباشرون",d2:"البحث عن المصنّعين في كوريا",
+f3:"فرص دولية",d3:"تعاون بلا حدود",
+f4:"تعاون موثوق",d4:"علاقات تجارية طويلة الأمد",
+products:"منتجاتنا",productsText:"يجري حالياً إعداد مجموعة المنتجات والعروض المقدمة للشركاء. تواصلوا معنا لمناقشة التعاون.",
+contact:"اتصل بنا",contactText:"للاستفسارات التجارية الدولية:",social:"ستتوفر روابط حساباتنا على وسائل التواصل الاجتماعي قريباً."
+}
+};
+
+function changeLanguage(lang){
+const words=translations[lang]||translations.ru;
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+document.querySelectorAll("[data-t]").forEach(el=>{
+const key=el.getAttribute("data-t");
+if(words[key]) el.textContent=words[key];
+});
+localStorage.setItem("mk-language",lang);
+}
+const selector=document.getElementById("lang");
+selector.addEventListener("change",()=>changeLanguage(selector.value));
+const saved=localStorage.getItem("mk-language")||"ru";
+selector.value=saved;
+changeLanguage(saved);
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
